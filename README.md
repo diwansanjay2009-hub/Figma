@@ -193,5 +193,25 @@ styleguide.css:
 ~~~
 
 OUTPUT:
+
+<img width="788" height="510" alt="Screenshot 2026-12-05 194512" src="https://github.com/user-attachments/assets/7f6532a6-2b6b-4a1d-850c-3c98af4f56e4" />
+<img width="837" height="582" alt="Screenshot 2026-12-05 194535" src="https://github.com/user-attachments/assets/7e07d043-c3de-4462-9698-c0b875f3fcd5" />
+<img width="827" height="587" alt="Screenshot 2026-12-05 194553" src="https://github.com/user-attachments/assets/6395d775-8569-4d7e-ba8f-8444418ff82c" />
+<img width="832" height="590" alt="Screenshot 2026-12-05 194610" src="https://github.com/user-attachments/assets/7a5740cd-3aa0-4034-8f58-bb1b7526c2a1" />
+<img width="833" height="590" alt="Screenshot 2026-12-05 194635" src="https://github.com/user-attachments/assets/6d625675-b03b-4648-ba29-bf1793d588f5" />
+<img width="832" height="590" alt="Screenshot 2026-12-05 194610" src="https://github.com/user-attachments/assets/020ec88c-ade2-47ca-885d-e44ea5eda242" />
+<img width="858" height="231" alt="Screenshot 2026-12-05 194723" src="https://github.com/user-attachments/assets/3e275216-6740-48a6-aa46-8de9c09d484a" />
+
+
+
+
+
+
+
+
+
+
+
 RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
+
