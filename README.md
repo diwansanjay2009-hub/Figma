@@ -33,7 +33,10 @@ Step 7:
 Select the specific frame while generating code using Anima plugin.
 
 CODE:
+
 index.html:
+
+
 ~~~<!DOCTYPE html>
 <html>
 <head>
@@ -48,7 +51,10 @@ index.html:
 <div class="register-here-now" ><div class="text-wrapper" >Register here now</div></div></div>
 </body>
 </html>~~~
+
 globals.css:
+
+
 ~~~@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
 * {
   -webkit-font-smoothing: antialiased;
@@ -79,7 +85,10 @@ a {
   font-family: "Inter";
   src: local("Inter");
 }~~~
+
 style.css:
+
+
 ~~~.desktop {
   background-color: #ffffff;
   width: 100%;
@@ -131,7 +140,10 @@ style.css:
   white-space: nowrap;
   font-style: var(--gather-heading-2-font-style);
 }~~~
+
 styleguide.css:
+
+
 ~~~:root {
   --gather-ink: rgba(23, 43, 40, 1);
   --gather-muted: rgba(88, 107, 101, 1);
