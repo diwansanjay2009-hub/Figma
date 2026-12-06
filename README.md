@@ -33,10 +33,8 @@ Step 7:
 Select the specific frame while generating code using Anima plugin.
 
 CODE:
-
-OUTPUT:
 index.html:
-<!DOCTYPE html>
+~~~<!DOCTYPE html>
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -49,14 +47,14 @@ index.html:
 <div class="desktop" ><div class="hackathon-event" >Hackathon event <br/>&nbsp;&nbsp;&nbsp;&nbsp;Registration</div>
 <div class="register-here-now" ><div class="text-wrapper" >Register here now</div></div></div>
 </body>
-</html>
+</html>~~~
 globals.css:
-@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+~~~@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
 * {
   -webkit-font-smoothing: antialiased;
   box-sizing: border-box;
 }
-html,
+html
 body {
   margin: 0px;
   min-height: 100%;
@@ -80,9 +78,9 @@ a {
 @font-face {
   font-family: "Inter";
   src: local("Inter");
-}
+}~~~
 style.css:
-.desktop {
+~~~.desktop {
   background-color: #ffffff;
   width: 100%;
   min-width: 1440px;
@@ -132,9 +130,9 @@ style.css:
   line-height: var(--gather-heading-2-line-height);
   white-space: nowrap;
   font-style: var(--gather-heading-2-font-style);
-}
+}~~~
 styleguide.css:
-:root {
+~~~:root {
   --gather-ink: rgba(23, 43, 40, 1);
   --gather-muted: rgba(88, 107, 101, 1);
   --gather-paper: rgba(246, 247, 242, 1);
@@ -180,5 +178,8 @@ styleguide.css:
   --gather-caption-font-style: normal;
   --gather-card-elevation: 0px 8px 32px 0px rgba(10, 31, 23, 0.06);
 }
+~~~
+
+OUTPUT:
 RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
